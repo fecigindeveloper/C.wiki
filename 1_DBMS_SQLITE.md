@@ -1,6 +1,6 @@
 Karakteristik<br>
 1. Real-world entity
-2. Realation-based tables
+2. Relation-based tables
 3. Isolation of data and application
 4. Lass redundancy
 5. Consistency
